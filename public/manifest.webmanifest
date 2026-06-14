@@ -1,0 +1,17 @@
+{
+  "name": "EduSync",
+  "short_name": "EduSync",
+  "description": "Offline-first academic grading system",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/pwa.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
